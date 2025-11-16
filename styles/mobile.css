@@ -1,0 +1,233 @@
+/*
+=========================================
+🌎 PLANETA ANIMAL — Estilo Base
+=========================================
+CORES OFICIAIS:
+#BF7D56  - Marrom claro (terra / acolhimento)
+#736449  - Marrom escuro (confiança / estabilidade)
+#BFB28A  - Bege (calma / natureza)
+#60A4BF  - Azul claro (esperança / vida)
+#03588C  - Azul escuro (profundidade / seriedade)
+
+TIPOGRAFIA:
+- Títulos: "Bebas Neue"
+- Textos: "Poppins"
+=========================================
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;500;600&display=swap');
+
+:root {
+  /* 🎨 Paleta Planeta Animal */
+  --cor-marrom: #736449;
+  --cor-marrom-claro: #BF7D56;
+  --cor-bege: #BFB28A;
+  --cor-azul: #60A4BF;
+  --cor-azul-escuro: #03588C;
+  --cor-fundo: #fdfcfb;
+  --cor-texto: #2b2b2b;
+
+  /* ✍️ Tipografia */
+  --fonte-titulo: "Bebas Neue", sans-serif;
+  --fonte-texto: "Poppins", sans-serif;
+
+  /* 📏 Espaçamentos */
+  --espaco-1: 8px;
+  --espaco-2: 16px;
+  --espaco-3: 24px;
+  --espaco-4: 32px;
+  --espaco-5: 48px;
+}
+
+/* =========================
+   ESTILOS GERAIS
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--fonte-texto);
+  color: var(--cor-texto);
+  background-color: var(--cor-fundo);
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+  border-radius: 8px;
+}
+
+/* =========================
+   CABEÇALHO E MENU
+========================= */
+header {
+  background-color: var(--cor-azul-escuro);
+  color: white;
+  padding: var(--espaco-2) 0;
+}
+
+header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 90%;
+  margin: auto;
+}
+
+.logo img {
+  height: 60px;
+}
+
+.main-nav ul {
+  list-style: none;
+  display: flex;
+  gap: var(--espaco-3);
+}
+
+.main-nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.main-nav a:hover {
+  color: var(--cor-bege);
+}
+
+/* =========================
+   SEÇÕES
+========================= */
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: auto;
+  padding: var(--espaco-5) 0;
+}
+
+h1, h2, h3 {
+  font-family: var(--fonte-titulo);
+  color: var(--cor-marrom);
+  letter-spacing: 1px;
+  margin-bottom: var(--espaco-2);
+}
+
+p, li {
+  font-size: 16px;
+  color: var(--cor-texto);
+  margin-bottom: var(--espaco-2);
+}
+
+ul {
+  list-style: disc;
+  padding-left: 20px;
+}
+
+/* =========================
+   HERO / INÍCIO
+========================= */
+.hero {
+  background: linear-gradient(
+      rgba(3, 88, 140, 0.7),
+      rgba(3, 88, 140, 0.7)
+    ),
+    url('../images/banner-animais.jpg') center/cover no-repeat;
+  color: white;
+  text-align: center;
+  padding: var(--espaco-6) 10px;
+  border-bottom: 6px solid var(--cor-marrom-claro);
+}
+
+.hero h1 {
+  font-size: 2.8rem;
+  font-family: var(--fonte-titulo);
+  margin-bottom: var(--espaco-2);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.hero p {
+  max-width: 700px;
+  margin: auto;
+  font-size: 1.1rem;
+}
+
+/* =========================
+   BOTÕES
+========================= */
+.btn {
+  display: inline-block;
+  background-color: var(--cor-marrom-claro);
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.3s;
+}
+
+.btn:hover {
+  background-color: var(--cor-marrom);
+}
+
+/* =========================
+   CONTATO
+========================= */
+.contato {
+  text-align: center;
+}
+
+.redes-sociais {
+  margin-top: var(--espaco-3);
+  display: flex;
+  justify-content: center;
+  gap: var(--espaco-3);
+}
+
+.redes-sociais a {
+  color: var(--cor-azul-escuro);
+  font-size: 1.8rem;
+  transition: 0.3s;
+}
+
+.redes-sociais a:hover {
+  color: var(--cor-marrom-claro);
+}
+
+/* =========================
+   RODAPÉ
+========================= */
+footer {
+  background-color: var(--cor-azul-escuro);
+  color: #fff;
+  text-align: center;
+  padding: var(--espaco-2);
+  font-size: 0.9rem;
+}
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+@media (max-width: 768px) {
+  header .container {
+    flex-direction: column;
+    gap: var(--espaco-2);
+  }
+
+  .main-nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .container {
+    padding: var(--espaco-4) 0;
+  }
+}
